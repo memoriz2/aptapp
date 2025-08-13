@@ -1,4 +1,64 @@
 {
-  "name": "APTCubeApp",
-  "displayName": "APTCubeApp"
+  "name": "aptcube-app",
+  "displayName": "APTCube",
+  "description": "APTCube 부동산 플랫폼을 모바일 앱으로 제공하는 하이브리드 애플리케이션입니다. 부동산 정보 검색, 매물 관리, 투자 분석 등 다양한 서비스를 편리하게 이용할 수 있습니다.",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "author": {
+    "name": "APTCube Development Team",
+    "email": "dev@aptcube.com",
+    "url": "https://www.aptcube.com"
+  },
+  "license": "Proprietary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aptcube/aptcube-app"
+  },
+  "keywords": [
+    "부동산",
+    "APT",
+    "아파트",
+    "투자",
+    "매물",
+    "하이브리드앱",
+    "react-native",
+    "webview"
+  ],
+  "homepage": "https://www.aptcube.com",
+  "bugs": {
+    "url": "https://github.com/aptcube/aptcube-app/issues"
+  },
+  "engines": {
+    "node": ">=18",
+    "npm": ">=9"
+  },
+  "platforms": ["android"],
+  "main": "index.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "start": "react-native start",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "appStore": {
+    "category": "Business",
+    "contentRating": "Everyone",
+    "minimumAge": 0,
+    "supportedLanguages": ["ko"],
+    "features": [
+      "부동산 정보 검색",
+      "매물 관리",
+      "투자 분석",
+      "푸시 알림",
+      "네트워크 상태 감지"
+    ],
+    "permissions": {
+      "INTERNET": "APTCube 웹사이트 접속 및 부동산 서비스 이용을 위한 인터넷 연결",
+      "ACCESS_NETWORK_STATE": "네트워크 연결 상태 확인 및 연결 오류 시 사용자 알림"
+    },
+    "privacyPolicy": "https://www.aptcube.com/privacy",
+    "termsOfService": "https://www.aptcube.com/terms",
+    "supportEmail": "support@aptcube.com",
+    "supportUrl": "https://www.aptcube.com/support"
+  }
 }
